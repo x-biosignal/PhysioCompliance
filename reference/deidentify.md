@@ -24,10 +24,11 @@ deidentify(
 - x:
 
   A `PhysioExperiment`, `MultiPhysioExperiment`, `PhysioLongitudinal`,
-  or `PhysioCohort` (a multi-subject container whose subject-level
-  `colData` and every subject timeline are de-identified; unlike
-  MultiRate/Longitudinal it has a `metadata` slot, so its merged report
-  is stored there).
+  or `PhysioCohort` (a multi-subject container whose `metadata`,
+  subject-level `colData` and every subject timeline are de-identified).
+  Cohort reports use positional paths. The subject index uses positional
+  labels for a Safe Harbor candidate and one distinct token per subject,
+  in cohort order, for a pseudonymized record.
 
 - policy:
 
@@ -38,8 +39,8 @@ deidentify(
 
 - subject_id:
 
-  A scalar or field-aligned subject identifier used only for keyed date
-  shifting.
+  A scalar or field-aligned subject identifier used for keyed date
+  shifting and matching subject labels.
 
 - pseudonymization:
 
@@ -69,6 +70,11 @@ A modified object of the same S4 class.
 metadata slot. Their aggregate report is stored as a serializable
 `deidentification` attribute, while every child `PhysioExperiment` keeps
 its report in `metadata()`. Existing audit trails are linked per child.
+
+Exact matches to known subject IDs in metadata keys, row names, vector
+names and assay dimensions are relabelled before reports are built.
+Ambiguous replacements stop processing. Review unrecognized labels and
+identifiers embedded in longer text separately.
 
 ## Examples
 

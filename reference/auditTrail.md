@@ -13,7 +13,7 @@ auditTrail(x)
 - x:
 
   A
-  [PhysioExperiment::PhysioExperiment](https://x-biosignal.r-universe.dev/PhysioExperiment/reference/PhysioExperiment.html)
+  [PhysioExperiment::PhysioExperiment](https://rdrr.io/pkg/PhysioExperiment/man/PhysioExperiment.html)
   object.
 
 ## Value
@@ -32,15 +32,15 @@ x <- initializeAuditTrail(x, actor = "operator-01")
 auditTrail(x)
 #> <audit_trail> 1 event
 #>  sequence                   timestamp       actor                 action
-#>         1 2026-10-03T13:15:14.042502Z operator-01 initialize_audit_trail
+#>         1 2026-12-24T14:45:05.814847Z operator-01 initialize_audit_trail
 #>                   reason
 #>  audit trail initialized
 #>                                                       record_hash
-#>  2426dc5f51bb6e484e0cd143aec1431ecc216cb7465d975cbb4f85c6462a1333
+#>  0d454b712796f01a80a8bdacb3593df53ec121b70b4202737f1f6d2cc2c9d550
 #>                                                     previous_hash
 #>  0000000000000000000000000000000000000000000000000000000000000000
 #>                                                        entry_hash
-#>  490c19dd3f091069cfea9cb4d651132f2e1aa6c5435868b000f24215089c8769
+#>  0a3cfc516dc41d33e9b07d586cec873c74dfc4cda412cf0e28db1e4d8eca5f1b
 #>  hash_algorithm serialization_version  details
 #>          sha256                     3 <list:2>
 ```

@@ -101,9 +101,9 @@ key <- openssl::rand_bytes(32)
 p <- pseudonymize(c("subject-a", "subject-b", "subject-a"), key,
                   namespace = "study-example")
 p$values
-#> [1] "psn_5bff675b24d76d671bdfed35eb892389"
-#> [2] "psn_10cdec92619262df174236b4e33fb551"
-#> [3] "psn_5bff675b24d76d671bdfed35eb892389"
+#> [1] "psn_7da1e1750c81c1769ceaa5ef2ea1b571"
+#> [2] "psn_b512619fcd7354d1da3aff82eb4bd19b"
+#> [3] "psn_7da1e1750c81c1769ceaa5ef2ea1b571"
 identical(reidentify(p, key), c("subject-a", "subject-b", "subject-a"))
 #> [1] TRUE
 ```
@@ -256,12 +256,12 @@ report
 #> <conformance_report>
 #>   engineering readiness check
 #>   root id: SyntheticPkg 
-#>   checked at: 2026-10-03T13:15:21.005252Z 
+#>   checked at: 2026-12-24T14:45:15.457940Z 
 #>   packages: 1 
 #>   PASS: 4 
 #>   FAIL: 0 
 #>   NOT_EVALUATED: 2 
-#>   report hash: 43c36601b9e206b47c2a0c18d1a23d02ca8632bb774978150223ae0df9390104 
+#>   report hash: 6dae20dc3d547dcceaacb243e93a25a6a86e55b2a4d7a3476a044369bd65ce87 
 #>   This report records project engineering-readiness evidence; it is not a conformity conclusion.
 out <- writeConformanceReport(report, file.path(tempdir(), "conformance.json"))
 basename(out)

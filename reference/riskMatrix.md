@@ -65,5 +65,5 @@ riskMatrix(severity, probability, decisions,
 #>   severity levels: 2 
 #>   probability levels: 2 
 #>   explicit decisions: 4 
-#>   matrix hash: 6df531d07ce4581081cc782ae59a46e4243eefb0c4759731671998b852fa8220 
+#>   matrix hash: afb7301edfe6cad846ddbd3a270728bb25093c2b37e76945de1d04fced95b0b2 
 ```

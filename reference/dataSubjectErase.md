@@ -75,7 +75,7 @@ plan <- dataSubjectErase(
 )
 plan$plan
 #>   record_name                                               pre_erasure_digest
-#> 1    visit_01 1b265e4ca54c5e2d876c58f00f899b02406a0ba914dd69657168eab74f6a0669
+#> 1    visit_01 33ec10e545982e7621c65b664ea063f1e52140e1866b9b0e1b4215d4bde1d27e
 #>   decision retention_reason
 #> 1    erase             <NA>
 ```

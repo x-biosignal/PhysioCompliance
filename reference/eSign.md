@@ -16,7 +16,7 @@ eSign(x, signer, meaning, credential, sign, timestamp = Sys.time())
 - x:
 
   An initialized, currently valid
-  [PhysioExperiment::PhysioExperiment](https://x-biosignal.r-universe.dev/PhysioExperiment/reference/PhysioExperiment.html).
+  [PhysioExperiment::PhysioExperiment](https://rdrr.io/pkg/PhysioExperiment/man/PhysioExperiment.html).
 
 - signer:
 

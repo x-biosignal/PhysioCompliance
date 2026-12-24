@@ -1,5 +1,24 @@
 # Changelog
 
+## PhysioCompliance 0.4.3
+
+- [`pseudonymize()`](https://x-biosignal.github.io/PhysioCompliance/reference/pseudonymize.md)
+  retains the native GCM tag supplied by openssl 3 for
+  [`reidentify()`](https://x-biosignal.github.io/PhysioCompliance/reference/reidentify.md).
+  Existing maps keep their HMAC check. When reading older maps that lack
+  the native tag, openssl 3 still reports its warning.
+- [`deidentify()`](https://x-biosignal.github.io/PhysioCompliance/reference/deidentify.md)
+  processes cohort metadata and uses positions in report paths to keep
+  original subject identifiers out of the merged report. A pseudonymized
+  cohort uses its subject-aligned tokens throughout.
+- [`auditDeidentification()`](https://x-biosignal.github.io/PhysioCompliance/reference/auditDeidentification.md)
+  checks cohort indexes, metadata and timelines. Both transformation and
+  auditing inspect nested fields that share names with top-level
+  reports, and auditing also follows unnamed list elements.
+- Known subject IDs in metadata labels and intrinsic assay dimensions
+  are replaced before report paths are built. Ambiguous label collisions
+  stop processing. Cohort audits flag inconsistent subject tokens.
+
 ## PhysioCompliance 0.4.2
 
 ### Documentation

@@ -22,7 +22,7 @@ appendAuditEvent(
 - x:
 
   An initialized
-  [PhysioExperiment::PhysioExperiment](https://x-biosignal.r-universe.dev/PhysioExperiment/reference/PhysioExperiment.html)
+  [PhysioExperiment::PhysioExperiment](https://rdrr.io/pkg/PhysioExperiment/man/PhysioExperiment.html)
   object.
 
 - action:

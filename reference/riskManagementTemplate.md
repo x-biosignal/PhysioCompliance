@@ -78,6 +78,6 @@ tmpl
 #>   recorded class: unclassified 
 #>   classification review: pending 
 #>   files: 7 
-#>   content hash: 805b670a1f7d04d910f59e0f4bf53f4e6fdd2e495295236ba444af1819858ebd 
+#>   content hash: abee79451c4bfcadde382216d65c58837a850ceb0e54f9a6003fe71bcdc55dc4 
 unlink(parent, recursive = TRUE)
 ```
